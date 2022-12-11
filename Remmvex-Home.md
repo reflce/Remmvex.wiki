@@ -6,4 +6,5 @@ Welcome to the Remmvex wiki!
 ### 三、和Remmvex运行时环境软件同类别有谁？<br>
 >>Oracle JRE Version 8;Python embed program Version 3.11.1;<br>
 >>Remmvex runtime environment Version 7.0.00;<br>
-四、
+### 四、Remmvex运行时环境能否服务便利？
+>>Remmvex软件程序得益于电信运营商三网融合，以及当下云网融合，基础设施一体化的物理资源，可以服务网络畅通的任意地域。<br>
