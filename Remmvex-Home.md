@@ -5,3 +5,4 @@ Welcome to the Remmvex wiki!
 >>Remmvex运行时环境出现在，需要一种语言通畅的编码来实现语言理解，语言理解因为采用象形文字字符而变得易于被这种语言的母语使用者理解。<br>
 ### 3、和Remmvex运行时环境软件同类别有谁？<br>
 >>Oracle JRE Version 8;Python embed program Version 3.11.1;<br>
+>>Remmvex Runtime Environment Version 7.0.00;<br>
